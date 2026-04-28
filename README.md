@@ -26,5 +26,5 @@ I use a custom CMake-based build system.
 *   **Safety Delays**: Implemented using `osDelay()` to ensure CPU efficiency.
 
 ---
-*Created by PeterSysEng as part of my embedded systems learning journey.*
+*Created by PeterSysEng.*
 
