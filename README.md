@@ -1,6 +1,6 @@
 # STM32 FreeRTOS Traffic Light System
 
-This is my first embedded project using FreeRTOS on an STM32F103 Nucleo-64 board.
+This is an embedded project using FreeRTOS on an STM32F103 Nucleo-64 board.
 
 ## Project Description
 A modular traffic light controller that simulates a real-world intersection with a pedestrian request button. The project demonstrates the use of:
