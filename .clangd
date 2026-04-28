@@ -1,0 +1,10 @@
+CompileFlags:
+  CompilationDatabase: "."
+  Add: ["--query-driver=/usr/bin/arm-none-eabi*"]
+
+# This disable the freeRTOS.h include error
+Diagnostics:
+  Suppress: ["pp_file_not_found", "drv_variable_reserverd"]
+
+
+
