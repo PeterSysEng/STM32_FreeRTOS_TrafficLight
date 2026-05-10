@@ -28,3 +28,4 @@ I use a custom CMake-based build system.
 ---
 *Created by PeterSysEng.*
 
+[![Watch the video](https://img.youtube.com/vi/AfxQKl1kTak/0.jpg)](https://www.youtube.com/watch?v=AfxQKl1kTak)
